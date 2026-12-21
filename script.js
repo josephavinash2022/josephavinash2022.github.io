@@ -87,10 +87,10 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
   revealEls.forEach((el) => revealObserver.observe(el));
 }
 
-// Interactive FinPay screenshot gallery
+// Interactive AegisClear Core screenshot gallery
 const galleryTabs = document.querySelectorAll(".gallery-tab");
-const galleryImg = document.querySelector("#finpay-gallery-img");
-const galleryCaption = document.querySelector("#finpay-gallery-caption");
+const galleryImg = document.querySelector("#aegisclear-gallery-img");
+const galleryCaption = document.querySelector("#aegisclear-gallery-caption");
 
 galleryTabs.forEach((tab) => {
   tab.addEventListener("click", () => {
