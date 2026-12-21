@@ -48,8 +48,8 @@
         <p class="hero-description">Senior Quality Engineering professional with 10+ years of experience across banking, retail e-commerce, and healthcare. Architected Playwright, Selenium, REST/GraphQL API, performance, and CI/CD frameworks for PNC Bank, Tailored Brands, BCBS, Target, and Comerica Bank.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">Explore AegisClear Core →</a>
+          <a class="button button-secondary" href="files/aegisclear-qa-security-report.html" target="_blank" rel="noopener noreferrer">Live Eval Gate Report ↗</a>
           <a class="button button-secondary" href="files/Avinash_Reddy_Yeruva_Resume.pdf" download>Download Resume ↓</a>
-          <a class="button button-secondary" href="files/AegisClear_Security_Gate_Report.pdf" download>Security Gate PDF ↓</a>
         </div>
         <div class="social-links" aria-label="Profile links">
           <a href="https://www.linkedin.com/in/avinash-reddy-/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
@@ -88,7 +88,7 @@
       <div class="proof-inner">
         <div><strong>10<span>+</span></strong><small>Years in Quality Engineering</small></div>
         <div><strong>6</strong><small>Enterprise organizations</small></div>
-        <div><strong>24 / 24</strong><small>Verified OWASP + E2E Security Gate (0 flaky)</small></div>
+        <div><strong>30 / 30</strong><small>Independent Eval Gate (OWASP + E2E + Broker)</small></div>
         <div><strong>3</strong><small>Certifications (ISTQB, Java, BDD)</small></div>
       </div>
     </section>
@@ -241,13 +241,14 @@
             <h3>Institutional Payment Clearing, AML Risk &amp; Cryptographic Ledger Platform</h3>
             <p>Architected a 100% original, zero-framework-bloat financial clearing engine backed by <strong>SQLite3 ACID (WAL)</strong> integer-cent double-entry accounting, a <strong>SHA-256 hash-chained tamper-evident ledger</strong>, real-time <strong>OFAC/BSA AML screening</strong>, live <strong>SIEM telemetry</strong>, and a strict <strong>OWASP Top-10 hardened gateway</strong>.</p>
             <ul class="resume-points">
-              <li><strong>24 / 24 verified Security Gate tests passing (100%):</strong> 16 OWASP Top-10 &amp; API Security + SQLite ACID tests + 8 Playwright TypeScript E2E, DOM-XSS, Live SIEM Self-Check, RBAC &amp; WCAG 2.1 AA tests</li>
-              <li><strong>OWASP Top-10 Hardening &amp; Verification:</strong> SQLi (A03), XSS &amp; strict CSP with zero <code>unsafe-inline</code> / zero <code>innerHTML</code>, SSRF metadata blocking (A10), CSV formula-injection neutralization, BOLA/IDOR SQL tenant isolation (A01), HS256-pinned JWT blocking <code>alg:none</code> &amp; expired tokens (A07), CSRF Origin + <code>X-CSRF-Token</code>, Anti-Mass-Assignment allow-lists (A04), HTTP verb/TRACE <code>405</code> &amp; <code>413</code> DoS caps, Path Traversal root jail, <code>423</code> Account Lockout &amp; <code>429</code> Rate Limiting</li>
-              <li><strong>Tamper-Evident Double-Entry SQL &amp; AML Dual-Control:</strong> Out-of-band SQLite row modification automatically detected at exact <code>tamperedEntryId</code> via SHA-256 hash chain; OFAC-SDN rejection, BSA $8k–$10k structuring holds, and <code>RISK_ADMIN</code> dual-control settlement</li>
-              <li><strong>Jenkins CI/CD Release Gate:</strong> Cross-platform <code>Jenkinsfile</code> publishing unified JUnit XML, HTML/CSV/JSON/PDF Security Gate Dashboard, and 0 WCAG 2.1 AA violations across desktop &amp; mobile (<code>390×844</code>)</li>
+              <li><strong>30 / 30 Independent Eval Gate tests passing (100%):</strong> 16 OWASP Top-10 &amp; API Security + SQLite ACID tests + 8 Playwright TypeScript E2E/DOM-XSS/WCAG tests + 6 Multi-Agent Core-Broker, Hook &amp; Git Worktree Governance tests</li>
+              <li><strong>Senior SDET Multi-Agent Architecture:</strong> Compact <code>CLAUDE.md</code>, strict <code>.claude/ownership.json</code> &amp; PreToolUse/Stop hooks, <code>core-broker/</code> Git worktree isolation, live <code>tasks/board.md</code>, append-only <code>.agent-runs/</code> failure/assumption logs, and independent <code>eval-gate/</code> (no agent self-certifies completion)</li>
+              <li><strong>OWASP Top-10 Hardening &amp; Verification:</strong> SQLi (A03), XSS &amp; strict CSP (zero <code>unsafe-inline</code> / zero <code>innerHTML</code>), SSRF metadata guard (A10), CSV formula neutralization, BOLA/IDOR SQL tenant isolation (A01), HS256-pinned JWT blocking <code>alg:none</code> &amp; expired tokens (A07), CSRF Origin + <code>X-CSRF-Token</code>, Anti-Mass-Assignment allow-lists (A04), HTTP verb/TRACE <code>405</code> &amp; <code>413</code> DoS caps, Path Traversal root jail, <code>423</code> Lockout &amp; <code>429</code> Rate Limits</li>
+              <li><strong>CI/CD, Performance &amp; Cloud Hosting:</strong> Declarative <code>Jenkinsfile</code>, GitHub Actions <code>eval-gate.yml</code>, k6 load SLA (<code>p95 &lt; 300ms</code>), non-root <code>Dockerfile</code>, <code>render.yaml</code> blueprint, and <code>0</code> WCAG 2.1 AA violations desktop &amp; mobile</li>
             </ul>
             <div class="hero-actions">
               <a class="button button-primary" href="https://github.com/josephavinash2022/aegisclear-qe-platform" target="_blank" rel="noopener noreferrer">View Code on GitHub ↗</a>
+              <a class="button button-secondary" href="files/aegisclear-qa-security-report.html" target="_blank" rel="noopener noreferrer">Live Eval Gate Report ↗</a>
               <a class="button button-secondary" href="files/AegisClear_Security_Gate_Report.pdf" download>Security Gate PDF ↓</a>
             </div>
           </div>
@@ -279,10 +280,16 @@
                 SIEM Security Log
               </button>
               <button type="button" class="gallery-tab" role="tab" aria-selected="false"
+                data-src="files/06_agent_ops_eval_gate.png"
+                data-alt="AegisClear Core Multi-Agent SDET Governance and Independent Eval Gate UI"
+                data-caption="5. Agent Ops &amp; Eval Gate — Live .claude/ownership.json file-ownership matrix, isolated Git worktree enforcement, .agent-runs failure/assumption telemetry, and independent Eval Gate certification.">
+                Agent Ops &amp; Eval Gate
+              </button>
+              <button type="button" class="gallery-tab" role="tab" aria-selected="false"
                 data-src="files/05_security_gate_report.png"
-                data-alt="AegisClear Core Jenkins QA and OWASP Security Gate Report (24/24 PASS)"
-                data-caption="5. Jenkins Security Gate Report — Unified 24/24 PASS (100%) executive dashboard combining 16 OWASP/API Security &amp; SQL ACID tests and 8 Playwright E2E/WCAG 2.1 AA tests.">
-                Security Gate (24/24)
+                data-alt="AegisClear Core Jenkins QA and OWASP Security Gate Report (30/30 PASS)"
+                data-caption="6. Independent Eval Gate Report — Unified 30/30 PASS (100%) executive dashboard combining 16 OWASP/API Security tests, 8 Playwright E2E/WCAG tests, and 6 Core-Broker/Hook Governance tests.">
+                Eval Gate (30/30)
               </button>
             </div>
             <div class="gallery-frame">
