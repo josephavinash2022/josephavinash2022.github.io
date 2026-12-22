@@ -237,48 +237,54 @@
 
         <div class="project-row" data-reveal style="margin-bottom: 32px;">
           <div>
-            <p class="project-kicker">PRODUCTION AI ENGINEERING · HYBRID RAG · VERCEL FLUID COMPUTE</p>
-            <h3>rag-citation-engine v2.0 — 6-Stage Hybrid RAG &amp; Citation Verification Platform</h3>
-            <ul class="tag-list"><li>Python 3.12</li><li>FastAPI + SSE</li><li>SQLite WAL + FTS5</li><li>Pydantic v2</li><li>Hybrid RRF + MMR</li><li>Prometheus SLOs</li></ul>
-            <p>Architected and deployed a production-grade, framework-free <strong>Hybrid RAG &amp; Verification engine</strong> live in the cloud on <strong>Vercel Fluid Compute</strong>. Combines Query Intelligence, native <strong>SQLite FTS5 BM25</strong> + L2-normalized dense vector search via <strong>Reciprocal Rank Fusion (k=60)</strong>, a Stage-3 <strong>Cross-Feature Pairwise MMR Reranker</strong>, and fail-closed claim-by-claim numeric citation verification.</p>
+            <p class="project-kicker">PRODUCTION AI ENGINEERING · HYBRID RAG · CLOUD &amp; OWASP LLM SECURITY</p>
+            <h3>rag-citation-engine v2.1 — Hybrid RAG, Citation &amp; Cloud Security Platform</h3>
+            <ul class="tag-list"><li>Python 3.12</li><li>FastAPI + SSE</li><li>SQLite WAL + FTS5</li><li>Hybrid RRF + MMR</li><li>Zero-Inline CSP</li><li>OWASP LLM Audit A+</li></ul>
+            <p>Architected and deployed a production-grade, framework-free <strong>Hybrid RAG, Citation Verification &amp; Cloud Security platform</strong> live on <strong>Vercel Fluid Compute</strong>. Combines Query Intelligence, native <strong>SQLite FTS5 BM25</strong> + L2-normalized dense vector search via <strong>Reciprocal Rank Fusion (k=60)</strong>, a Stage-3 <strong>Cross-Feature Pairwise MMR Reranker</strong>, fail-closed claim/numeric verification, and a live <strong>14-Control Cloud &amp; OWASP LLM Top-10 Security Audit</strong>.</p>
             <ul class="resume-points">
+              <li><strong>Live 14-Control Cloud &amp; OWASP LLM Security Audit (Grade A+ · 100/100):</strong> Zero-<code>unsafe-inline</code> strict CSP, Vercel Edge HSTS/framing/COOP/CORP headers, <code>403</code> WAF exploit-probe blocker (<code>/.env</code>, <code>/.git</code>, traversal), <code>413</code> DoS &amp; <code>405</code> verb caps, SQLi/IMDS-SSRF guards, and live OWASP <code>LLM01</code>/<code>LLM02</code>/<code>LLM06</code>/<code>LLM09</code> probes</li>
               <li><strong>Automated 12-Case CI Eval Gate (100% PASS):</strong> <code>100%</code> Citation Validity, <code>100%</code> Claim Support, <code>100%</code> Abstention Accuracy, <code>100%</code> Prompt-Injection Defense, <code>94.1%</code> Fact Coverage, and <code>88.9%</code> Precision@3 (up from <code>85.2%</code> single-mode) with <code>p50 &lt; 5ms</code> latency</li>
-              <li><strong>Defense-in-Depth AI Guardrails:</strong> Automatic ingress PII/API-key redaction before retrieval &amp; audit logging, indirect prompt-injection neutralization inside untrusted docs, pre-generation OOD abstention, and claim-level numeric hallucination detection</li>
-              <li><strong>Real-Time SSE Streaming &amp; 4-Tab Cloud Workbench:</strong> Progressive stage-by-stage SSE streaming (<code>POST /v1/query/stream</code>), side-by-side 4-mode A/B comparison (<code>/v1/compare</code>), live incremental SHA-256 ingestion (<code>/v1/ingest</code>), and live browser Eval Gate (<code>/v1/eval/run</code>)</li>
-              <li><strong>Enterprise Observability &amp; Portability:</strong> Provider-agnostic adapters (Local / Gemini / OpenAI / Ollama) with retries, structured JSON logs with <code>X-Request-ID</code>, SQLite query audit log, Prometheus <code>/metrics</code>, sliding-window <code>429</code> rate limits, Docker, and GitHub Actions CI</li>
+              <li><strong>Real-Time SSE Streaming &amp; 5-Tab Cloud Workbench:</strong> Progressive stage-by-stage SSE streaming (<code>POST /v1/query/stream</code>), 4-mode A/B comparison (<code>/v1/compare</code>), live SHA-256 ingestion (<code>/v1/ingest</code>), live Eval Gate (<code>/v1/eval/run</code>), and live Cloud Security Audit (<code>/v1/security/audit</code>)</li>
+              <li><strong>Enterprise Observability &amp; Portability:</strong> Provider-agnostic adapters (Local / Gemini / OpenAI / Ollama) with retries, structured JSON logs with <code>X-Request-ID</code>, zero-PII SQLite audit log, Prometheus <code>/metrics</code>, sliding-window <code>429</code> rate limits, Docker, and dual GitHub Actions CI gates</li>
             </ul>
             <div class="hero-actions">
               <a class="button button-primary" href="https://rag-citation-engine.vercel.app" target="_blank" rel="noopener noreferrer">Launch Live Cloud App ↗</a>
-              <a class="button button-secondary" href="https://rag-citation-engine.vercel.app/docs" target="_blank" rel="noopener noreferrer">OpenAPI Swagger Docs ↗</a>
-              <a class="button button-secondary" href="https://rag-citation-engine.vercel.app/metrics" target="_blank" rel="noopener noreferrer">Live Prometheus Metrics ↗</a>
+              <a class="button button-secondary" href="https://rag-citation-engine.vercel.app/v1/security/report.html" target="_blank" rel="noopener noreferrer">Live Security Audit (A+) ↗</a>
+              <a class="button button-secondary" href="https://rag-citation-engine.vercel.app/docs" target="_blank" rel="noopener noreferrer">OpenAPI Docs ↗</a>
             </div>
           </div>
 
           <div class="gallery-card">
             <div class="gallery-tabs" role="tablist" aria-label="rag-citation-engine screenshots">
               <button type="button" class="gallery-tab active" role="tab" aria-selected="true"
+                data-src="files/rag_04_cloud_security_audit.png"
+                data-alt="rag-citation-engine v2.1 PRO Live 14-Control Cloud and OWASP LLM Security Audit Grade A+"
+                data-caption="1. Live Cloud &amp; OWASP LLM Security Audit (Grade A+ · 14/14) — Verifies zero-unsafe-inline strict CSP, Vercel Edge security headers, live 403 WAF probe blocking, SQLi/SSRF defense, and OWASP LLM01/LLM02/LLM06/LLM09 guardrails in 6.56ms on Vercel Fluid Compute.">
+                Cloud Security (A+)
+              </button>
+              <button type="button" class="gallery-tab" role="tab" aria-selected="false"
                 data-src="files/rag_01_studio_sse.png"
-                data-alt="rag-citation-engine v2.0 PRO Live RAG Studio and 6-Stage SSE Pipeline Trace"
-                data-caption="1. RAG Studio &amp; 6-Stage SSE Trace — Live streaming hybrid retrieval for ERR-4029 with Cross-Feature MMR Reranker (0.891), 100% Claim-by-Claim numeric audit, and zero cross-service drift in 5.88ms.">
+                data-alt="rag-citation-engine v2.1 PRO Live RAG Studio and 6-Stage SSE Pipeline Trace"
+                data-caption="2. RAG Studio &amp; 6-Stage SSE Trace — Live streaming hybrid retrieval for ERR-4029 with Cross-Feature MMR Reranker (0.891), 100% Claim-by-Claim numeric audit, and zero cross-service drift in 5.88ms.">
                 RAG Studio &amp; SSE
               </button>
               <button type="button" class="gallery-tab" role="tab" aria-selected="false"
                 data-src="files/rag_02_pii_redaction.png"
-                data-alt="rag-citation-engine v2.0 PRO Automatic PII and API Key Redaction Guardrail"
-                data-caption="2. Ingress PII &amp; Secret Redaction — Automatically scrubs customer emails and API keys ([REDACTED_EMAIL], [REDACTED_API_KEY]) prior to retrieval and audit logging while still returning 100% verified citations.">
+                data-alt="rag-citation-engine v2.1 PRO Automatic PII and API Key Redaction Guardrail"
+                data-caption="3. Ingress PII &amp; Secret Redaction — Automatically scrubs customer emails and API keys ([REDACTED_EMAIL], [REDACTED_API_KEY]) prior to retrieval and audit logging while still returning 100% verified citations.">
                 PII Guardrail
               </button>
               <button type="button" class="gallery-tab" role="tab" aria-selected="false"
                 data-src="files/rag_03_eval_gate.png"
-                data-alt="rag-citation-engine v2.0 PRO Live 12-Case Production Eval Quality Gate"
-                data-caption="3. Live Cloud Eval Quality Gate — 12-case golden benchmark comparing BM25 vs Vector vs Hybrid RRF vs Hybrid+MMR Reranker (100% Citation Validity, 100% Claim Support, 100% Abstention, 100% Injection Defense).">
+                data-alt="rag-citation-engine v2.1 PRO Live 12-Case Production Eval Quality Gate"
+                data-caption="4. Live Cloud Eval Quality Gate — 12-case golden benchmark comparing BM25 vs Vector vs Hybrid RRF vs Hybrid+MMR Reranker (100% Citation Validity, 100% Claim Support, 100% Abstention, 100% Injection Defense).">
                 Eval Gate (12/12)
               </button>
             </div>
             <div class="gallery-frame">
-              <img id="rag-gallery-img" src="files/rag_01_studio_sse.png" alt="rag-citation-engine v2.0 PRO Live RAG Studio and 6-Stage SSE Pipeline Trace" />
+              <img id="rag-gallery-img" src="files/rag_04_cloud_security_audit.png" alt="rag-citation-engine v2.1 PRO Live 14-Control Cloud and OWASP LLM Security Audit Grade A+" />
             </div>
-            <p id="rag-gallery-caption" class="gallery-caption">1. RAG Studio &amp; 6-Stage SSE Trace — Live streaming hybrid retrieval for ERR-4029 with Cross-Feature MMR Reranker (0.891), 100% Claim-by-Claim numeric audit, and zero cross-service drift in 5.88ms.</p>
+            <p id="rag-gallery-caption" class="gallery-caption">1. Live Cloud &amp; OWASP LLM Security Audit (Grade A+ · 14/14) — Verifies zero-unsafe-inline strict CSP, Vercel Edge security headers, live 403 WAF probe blocking, SQLi/SSRF defense, and OWASP LLM01/LLM02/LLM06/LLM09 guardrails in 6.56ms on Vercel Fluid Compute.</p>
           </div>
         </div>
 
