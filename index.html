@@ -229,16 +229,63 @@
       <div class="section-wrap">
         <div class="section-topline" data-reveal>
           <div class="section-heading">
-            <p class="eyebrow">04 / FLAGSHIP INDUSTRIAL QE PLATFORM</p>
-            <h2>AegisClear Core <span>Clearing &amp; Cyber-Defense.</span></h2>
+            <p class="eyebrow">04 / FLAGSHIP PRODUCTION PLATFORMS</p>
+            <h2>Production AI &amp; <span>Industrial QE Systems.</span></h2>
           </div>
-          <a class="text-link" href="https://github.com/josephavinash2022/aegisclear-qe-platform" target="_blank" rel="noopener noreferrer">Open source repository ↗</a>
+          <a class="text-link" href="https://rag-citation-engine.vercel.app" target="_blank" rel="noopener noreferrer">Open Live AI Cloud App ↗</a>
+        </div>
+
+        <div class="project-row" data-reveal style="margin-bottom: 32px;">
+          <div>
+            <p class="project-kicker">PRODUCTION AI ENGINEERING · HYBRID RAG · VERCEL FLUID COMPUTE</p>
+            <h3>rag-citation-engine v2.0 — 6-Stage Hybrid RAG &amp; Citation Verification Platform</h3>
+            <ul class="tag-list"><li>Python 3.12</li><li>FastAPI + SSE</li><li>SQLite WAL + FTS5</li><li>Pydantic v2</li><li>Hybrid RRF + MMR</li><li>Prometheus SLOs</li></ul>
+            <p>Architected and deployed a production-grade, framework-free <strong>Hybrid RAG &amp; Verification engine</strong> live in the cloud on <strong>Vercel Fluid Compute</strong>. Combines Query Intelligence, native <strong>SQLite FTS5 BM25</strong> + L2-normalized dense vector search via <strong>Reciprocal Rank Fusion (k=60)</strong>, a Stage-3 <strong>Cross-Feature Pairwise MMR Reranker</strong>, and fail-closed claim-by-claim numeric citation verification.</p>
+            <ul class="resume-points">
+              <li><strong>Automated 12-Case CI Eval Gate (100% PASS):</strong> <code>100%</code> Citation Validity, <code>100%</code> Claim Support, <code>100%</code> Abstention Accuracy, <code>100%</code> Prompt-Injection Defense, <code>94.1%</code> Fact Coverage, and <code>88.9%</code> Precision@3 (up from <code>85.2%</code> single-mode) with <code>p50 &lt; 5ms</code> latency</li>
+              <li><strong>Defense-in-Depth AI Guardrails:</strong> Automatic ingress PII/API-key redaction before retrieval &amp; audit logging, indirect prompt-injection neutralization inside untrusted docs, pre-generation OOD abstention, and claim-level numeric hallucination detection</li>
+              <li><strong>Real-Time SSE Streaming &amp; 4-Tab Cloud Workbench:</strong> Progressive stage-by-stage SSE streaming (<code>POST /v1/query/stream</code>), side-by-side 4-mode A/B comparison (<code>/v1/compare</code>), live incremental SHA-256 ingestion (<code>/v1/ingest</code>), and live browser Eval Gate (<code>/v1/eval/run</code>)</li>
+              <li><strong>Enterprise Observability &amp; Portability:</strong> Provider-agnostic adapters (Local / Gemini / OpenAI / Ollama) with retries, structured JSON logs with <code>X-Request-ID</code>, SQLite query audit log, Prometheus <code>/metrics</code>, sliding-window <code>429</code> rate limits, Docker, and GitHub Actions CI</li>
+            </ul>
+            <div class="hero-actions">
+              <a class="button button-primary" href="https://rag-citation-engine.vercel.app" target="_blank" rel="noopener noreferrer">Launch Live Cloud App ↗</a>
+              <a class="button button-secondary" href="https://rag-citation-engine.vercel.app/docs" target="_blank" rel="noopener noreferrer">OpenAPI Swagger Docs ↗</a>
+              <a class="button button-secondary" href="https://rag-citation-engine.vercel.app/metrics" target="_blank" rel="noopener noreferrer">Live Prometheus Metrics ↗</a>
+            </div>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-tabs" role="tablist" aria-label="rag-citation-engine screenshots">
+              <button type="button" class="gallery-tab active" role="tab" aria-selected="true"
+                data-src="files/rag_01_studio_sse.png"
+                data-alt="rag-citation-engine v2.0 PRO Live RAG Studio and 6-Stage SSE Pipeline Trace"
+                data-caption="1. RAG Studio &amp; 6-Stage SSE Trace — Live streaming hybrid retrieval for ERR-4029 with Cross-Feature MMR Reranker (0.891), 100% Claim-by-Claim numeric audit, and zero cross-service drift in 5.88ms.">
+                RAG Studio &amp; SSE
+              </button>
+              <button type="button" class="gallery-tab" role="tab" aria-selected="false"
+                data-src="files/rag_02_pii_redaction.png"
+                data-alt="rag-citation-engine v2.0 PRO Automatic PII and API Key Redaction Guardrail"
+                data-caption="2. Ingress PII &amp; Secret Redaction — Automatically scrubs customer emails and API keys ([REDACTED_EMAIL], [REDACTED_API_KEY]) prior to retrieval and audit logging while still returning 100% verified citations.">
+                PII Guardrail
+              </button>
+              <button type="button" class="gallery-tab" role="tab" aria-selected="false"
+                data-src="files/rag_03_eval_gate.png"
+                data-alt="rag-citation-engine v2.0 PRO Live 12-Case Production Eval Quality Gate"
+                data-caption="3. Live Cloud Eval Quality Gate — 12-case golden benchmark comparing BM25 vs Vector vs Hybrid RRF vs Hybrid+MMR Reranker (100% Citation Validity, 100% Claim Support, 100% Abstention, 100% Injection Defense).">
+                Eval Gate (12/12)
+              </button>
+            </div>
+            <div class="gallery-frame">
+              <img id="rag-gallery-img" src="files/rag_01_studio_sse.png" alt="rag-citation-engine v2.0 PRO Live RAG Studio and 6-Stage SSE Pipeline Trace" />
+            </div>
+            <p id="rag-gallery-caption" class="gallery-caption">1. RAG Studio &amp; 6-Stage SSE Trace — Live streaming hybrid retrieval for ERR-4029 with Cross-Feature MMR Reranker (0.891), 100% Claim-by-Claim numeric audit, and zero cross-service drift in 5.88ms.</p>
+          </div>
         </div>
 
         <div class="project-row" data-reveal>
           <div>
             <p class="project-kicker">ISO-20022 CLEARING · SQLITE WAL ACID · OWASP TOP-10 QE GATE</p>
-            <h3>Institutional Payment Clearing, AML Risk &amp; Cryptographic Ledger Platform</h3>
+            <h3>AegisClear Core — Institutional Payment Clearing, AML Risk &amp; Cryptographic Ledger Platform</h3>
             <p>Architected a 100% original, zero-framework-bloat financial clearing engine backed by <strong>SQLite3 ACID (WAL)</strong> integer-cent double-entry accounting, a <strong>SHA-256 hash-chained tamper-evident ledger</strong>, real-time <strong>OFAC/BSA AML screening</strong>, live <strong>SIEM telemetry</strong>, and a strict <strong>OWASP Top-10 hardened gateway</strong>.</p>
             <ul class="resume-points">
               <li><strong>30 / 30 Independent Eval Gate tests passing (100%):</strong> 16 OWASP Top-10 &amp; API Security + SQLite ACID tests + 8 Playwright TypeScript E2E/DOM-XSS/WCAG tests + 6 Multi-Agent Core-Broker, Hook &amp; Git Worktree Governance tests</li>

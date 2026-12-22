@@ -87,26 +87,28 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
   revealEls.forEach((el) => revealObserver.observe(el));
 }
 
-// Interactive AegisClear Core screenshot gallery
-const galleryTabs = document.querySelectorAll(".gallery-tab");
-const galleryImg = document.querySelector("#aegisclear-gallery-img");
-const galleryCaption = document.querySelector("#aegisclear-gallery-caption");
+// Interactive screenshot galleries (scoped per .gallery-card so multiple projects coexist cleanly)
+document.querySelectorAll(".gallery-card").forEach((card) => {
+  const tabs = card.querySelectorAll(".gallery-tab");
+  const img = card.querySelector(".gallery-frame img");
+  const caption = card.querySelector(".gallery-caption");
 
-galleryTabs.forEach((tab) => {
-  tab.addEventListener("click", () => {
-    galleryTabs.forEach((t) => {
-      t.classList.remove("active");
-      t.setAttribute("aria-selected", "false");
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      tabs.forEach((t) => {
+        t.classList.remove("active");
+        t.setAttribute("aria-selected", "false");
+      });
+      tab.classList.add("active");
+      tab.setAttribute("aria-selected", "true");
+      if (img) {
+        img.src = tab.getAttribute("data-src");
+        img.alt = tab.getAttribute("data-alt");
+      }
+      if (caption) {
+        caption.textContent = tab.getAttribute("data-caption");
+      }
     });
-    tab.classList.add("active");
-    tab.setAttribute("aria-selected", "true");
-    if (galleryImg) {
-      galleryImg.src = tab.getAttribute("data-src");
-      galleryImg.alt = tab.getAttribute("data-alt");
-    }
-    if (galleryCaption) {
-      galleryCaption.textContent = tab.getAttribute("data-caption");
-    }
   });
 });
 
